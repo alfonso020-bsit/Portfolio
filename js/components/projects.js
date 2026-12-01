@@ -1,46 +1,68 @@
 const projectsData = [
   {
     title: 'AgriExpert',
-    description: 'A Rice Pest and Disease Detection, Management and Expert Collaboration Web Application Using Convolutional Neural Network.',
-    tags: ['Front-end: Web App', 'Back-end: Django (Python)', 'Database: Supabase', 'ML: CNN', 'Tools: Cursor', 'Tools: VS Code', 'Tools: Git', 'Tools: Postman'],
+    role: 'Lead Developer · 2025',
+    description:
+      'A rice pest and disease detection, management, and expert collaboration web application using Convolutional Neural Networks. Includes real-time outbreak monitoring and a consultation interface connecting farmers with experts.',
+    tags: ['CNN / Deep Learning', 'Django (Python)', 'Supabase', 'Web App', 'Git'],
     image: 'assets/images/AgriExpert.jpg',
     repoUrl: 'https://github.com/alfonso020-bsit/agriexpertnewrepo.git',
+    award: 'Best Capstone',
   },
   {
     title: 'CrediLink',
-    description: 'An Ionic-Based Mobile Application for Vendor Debt Tracking, Balance Monitoring, and Smart Notification Management.',
-    tags: ['Mobile: Ionic + Angular', 'Tools: Android Studio', 'Tools: Git', 'Tools: Bitbucket', 'Tools: Postman', 'Tools: VS Code'],
+    role: 'Mobile Developer · 2025',
+    description:
+      'An Ionic-based cross-platform mobile application for vendor debt tracking and balance monitoring, with POS features for real-time financial synchronization and smart notification management.',
+    tags: ['Ionic', 'Angular', 'Mobile', 'Android Studio', 'Git'],
     image: 'assets/images/CrediLink.jpg',
     repoUrl: 'https://github.com/alfonso020-bsit/CrediLink.git',
   },
   {
     title: 'SmartMill',
-    description: "A Web-Based Rice Inventory, Sales, Ordering, and Scheduling System for Mortel's Farmer Center Ricemill.",
-    tags: ['Front-end: Web', 'Back-end: Laravel (PHP)', 'Database: MySQL', 'Tools: VS Code', 'Tools: Postman', 'Tools: Git'],
+    role: 'Web Developer · 2024',
+    description:
+      "An automated web-based inventory and sales system for Mortel's Farmer Center Ricemill, designed to reduce manual data-entry errors and provide instant visibility into warehouse levels and sales trends.",
+    tags: ['Laravel (PHP)', 'MySQL', 'Inventory', 'Reporting', 'Git'],
     image: null,
     repoUrl: 'https://github.com/alfonso020-bsit/SmartMill.git',
   },
   {
+    title: 'AgriEase',
+    role: 'AI Developer · 2024',
+    description:
+      'An AI-driven image analysis tool focused on early symptom recognition for plant pathology, using high-resolution image processing to give farmers actionable prevention strategies.',
+    tags: ['AI / Image Analysis', 'Plant Pathology', 'Python'],
+    image: null,
+    repoUrl: '#',
+  },
+  {
     title: 'E-GMRC',
-    description: 'An Educational Interactive System in Teaching Good Moral and Right Conduct Subject for young learners.',
-    tags: ['Front-end: HTML/CSS/JS', 'Tools: Figma', 'Tools: Git', 'Tools: VS Code'],
+    role: 'Front-end Developer',
+    description:
+      'An educational interactive system for teaching Good Moral and Right Conduct to young learners.',
+    tags: ['HTML/CSS/JS', 'Figma', 'Git'],
     image: null,
     repoUrl: '#',
   },
   {
     title: 'AgriSync',
-    description: "A Desktop Application for Inventory Management and POS Operations in Mortel's Farmers Ricemill.",
-    tags: ['Desktop: C# (.NET)', 'Front-end: Windows UI', 'Tools: Visual Studio', 'Tools: Git', 'Tools: Bitbucket'],
+    role: 'Desktop Developer',
+    description:
+      "A desktop application for inventory management and POS operations in Mortel's Farmers Ricemill.",
+    tags: ['C# (.NET)', 'Windows UI', 'Visual Studio', 'Git'],
     image: null,
     repoUrl: '#',
   },
   {
     title: "Dayot's Hardware Hub",
-    description: 'A WordPress-based project for a hardware business, focused on product browsing and customer inquiries.',
-    tags: ['Front-end: WordPress', 'Back-end: PHP', 'Tools: Figma', 'Tools: Postman', 'Tools: Git', 'Tools: Bitbucket'],
+    role: 'WordPress Developer',
+    description:
+      'A WordPress-based project for a hardware business, focused on product browsing and customer inquiries.',
+    tags: ['WordPress', 'PHP', 'Figma', 'Git'],
     image: null,
     repoUrl: '#',
-  }
+  },
 ];
 
 export function renderProjects(container) {
@@ -53,7 +75,7 @@ export function renderProjects(container) {
       <div class="section__header">
         <span class="section__label">// My Work</span>
         <h2 class="section__title">Featured <span class="text-gradient">Projects</span></h2>
-        <p class="section__subtitle">A selection of projects I've built during my studies and personal time.</p>
+        <p class="section__subtitle">Key academic and development projects from my studies and professional work.</p>
       </div>
 
       <div class="projects__grid">
@@ -87,7 +109,11 @@ function renderProjectCard(project) {
         </div>
       </div>
       <div class="project-card__body">
-        <h3 class="project-card__title">${project.title}</h3>
+        <div class="project-card__heading">
+          <h3 class="project-card__title">${project.title}</h3>
+          ${project.award ? `<span class="project-card__award">${project.award}</span>` : ''}
+        </div>
+        ${project.role ? `<p class="project-card__role">${project.role}</p>` : ''}
         <p class="project-card__description">${project.description}</p>
         <div class="project-card__tags">
           ${project.tags.map(tag => `<span class="project-card__tag">${tag}</span>`).join('')}

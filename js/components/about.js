@@ -4,9 +4,11 @@ export function renderAbout(container) {
   section.id = 'about';
 
   const infoItems = [
+    { label: 'University', value: 'Mindoro State University' },
     { label: 'Degree', value: 'BS Information Technology' },
-    { label: 'Batch', value: 'Class of 2026' },
-    { label: 'Focus', value: 'Web Development' },
+    { label: 'Years', value: '2022 – 2026' },
+    { label: 'Honors', value: 'Magna Cum Laude' },
+    { label: 'Award', value: 'Best Capstone — AgriExpert' },
     { label: 'Status', value: 'Open to Opportunities' },
   ];
 
@@ -21,22 +23,25 @@ export function renderAbout(container) {
       <div class="about__grid">
         <div class="about__image-col animate-on-scroll">
           <div class="about__image-frame">
-            <img src="assets/images/Alfonso.jpg" alt="Profile photo" loading="lazy">
+            <img src="assets/images/Alfonso.jpg" alt="Angelica L. Alfonso" loading="lazy">
           </div>
           <div class="about__image-accent"></div>
         </div>
 
         <div class="about__text animate-on-scroll">
-          <h3>A Future-Ready IT Professional</h3>
+          <h3>Software Developer &amp; IT Graduate</h3>
           <p>
-            I am a Bachelor of Science in Information Technology graduate from the 
-            Class of 2026. Throughout my academic journey, I have developed a strong 
-            foundation in software development, web technologies, and problem-solving.
+            I am Angelica L. Alfonso, a Bachelor of Science in Information Technology
+            graduate from <strong>Mindoro State University</strong> (2022–2026). I graduated
+            <strong>Magna Cum Laude</strong>, was recognized as
+            <strong>Outstanding IT Student of the Year</strong>, and received the
+            <strong>Best Capstone Award</strong> for AgriExpert.
           </p>
           <p>
-            My passion lies in creating intuitive, responsive, and accessible digital 
-            experiences. I believe that technology, when thoughtfully applied, can 
-            make a meaningful difference in people's lives.
+            I have experience as a Software Developer building web and mobile features
+            with Laravel, Vue, and Flutter. I care about clean interfaces, reliable
+            integrations, and technology that makes a practical difference for users—
+            and I'm open to new opportunities where I can grow and contribute.
           </p>
 
           <div class="about__info-grid">
@@ -48,10 +53,16 @@ export function renderAbout(container) {
             `).join('')}
           </div>
 
-          <a href="#contact" class="btn btn--primary">
-            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-            Contact Me
-          </a>
+          <div class="about__actions">
+            <a href="#contact" class="btn btn--primary">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              Contact Me
+            </a>
+            <a href="assets/resume/ALFONSO_ANGELICA_RESUME.pdf" class="btn btn--outline" download>
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Download Resume
+            </a>
+          </div>
         </div>
       </div>
     </div>

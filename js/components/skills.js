@@ -1,35 +1,31 @@
 const skillsData = {
-  'Frontend': [
-    { name: 'HTML5', icon: '🌐' },
-    { name: 'CSS3', icon: '🎨' },
-    { name: 'JavaScript', icon: '⚡' },
-    { name: 'Vue', icon: '🟩' },
-    { name: 'Laravel + Vue', icon: '🧩' },
-    { name: 'WordPress', icon: '📰' },
-    { name: 'Bootstrap', icon: '📐' },
-    { name: 'Tailwind CSS', icon: '💨' },
-  ],
-  'Backend': [
+  'Programming': [
     { name: 'PHP', icon: '🐘' },
-    { name: 'Laravel', icon: '🔺' },
-    { name: 'Node.js', icon: '🟢' },
     { name: 'Python', icon: '🐍' },
-    { name: 'Django', icon: '🟢' },
     { name: 'Java', icon: '☕' },
-    { name: 'MySQL', icon: '🗄️' },
-    { name: 'MongoDB', icon: '🍃' },
-    { name: 'Supabase', icon: '🧊' },
+    { name: 'JavaScript', icon: '⚡' },
+    { name: 'Laravel', icon: '🔺' },
+    { name: 'Django', icon: '🟢' },
+    { name: 'Vue', icon: '🟩' },
+    { name: 'HTML5 / CSS3', icon: '🌐' },
+  ],
+  'Mobile & Design': [
+    { name: 'Ionic', icon: '📱' },
+    { name: 'Flutter', icon: '💙' },
+    { name: 'Android Studio', icon: '🤖' },
+    { name: 'Adobe XD', icon: '🟣' },
+    { name: 'Figma', icon: '🎯' },
+    { name: 'Canva', icon: '🖌️' },
   ],
   'Tools': [
-    { name: 'Cursor', icon: '✨' },
-    { name: 'VS Code', icon: '💻' },
-    { name: 'Visual Studio', icon: '🟣' },
-    { name: 'Android Studio', icon: '🤖' },
     { name: 'Git', icon: '📦' },
     { name: 'Bitbucket', icon: '🧰' },
-    { name: 'Figma', icon: '🎯' },
+    { name: 'Monday.com', icon: '📋' },
+    { name: 'Agile', icon: '🔁' },
+    { name: 'AI Prompting', icon: '✨' },
+    { name: 'Cursor', icon: '⌨️' },
+    { name: 'VS Code', icon: '💻' },
     { name: 'Postman', icon: '📮' },
-    { name: 'Google Play Console', icon: '📱' },
   ],
 };
 
@@ -45,7 +41,7 @@ export function renderSkills(container) {
       <div class="section__header">
         <span class="section__label">// My Skills</span>
         <h2 class="section__title">Technologies & <span class="text-gradient">Tools</span></h2>
-        <p class="section__subtitle">The technologies I've been working with throughout my studies and projects.</p>
+        <p class="section__subtitle">Programming, mobile/UI design, and development tools from my resume and day-to-day work.</p>
       </div>
 
       <div class="skills__tabs">

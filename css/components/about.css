@@ -88,6 +88,12 @@
   font-size: var(--fs-sm);
 }
 
+.about__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+}
+
 /* Responsive */
 @media (max-width: 768px) {
   .about__grid {
